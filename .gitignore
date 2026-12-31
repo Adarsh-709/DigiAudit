@@ -1,0 +1,31 @@
+# Secrets & Environment
+.env
+.env.*
+backend/.env
+backend/.env.*
+!.env.example
+!backend/.env.example
+
+# Persistent Browser Sessions & Local Audit Outputs
+backend/ig_session/
+backend/runs/
+
+# Python Environments & Caches
+backend/.venv/
+backend/venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Frontend Dependencies & Build Outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

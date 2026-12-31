@@ -1,0 +1,264 @@
+{
+  "business_name": "XYZ Homestay",
+  "business_category": "Boutique Homestay & Eco-Retreat",
+  "overall_health_verdict": "Solid Foundation, Needs Automation",
+  "audited_at": "2026-12-31T00:00:00+00:00",
+  "mode": "mock",
+  "scores": {
+    "overall": 68,
+    "seo": 74,
+    "aeo": 46,
+    "conversion": 62,
+    "social": 64
+  },
+  "summary": "XYZ Homestay presents an inviting brand identity with clear room photography and WhatsApp inquiry links, but relies on manual inquiry forms instead of automated instant booking and payment checkout. Adding Schema.org LodgingBusiness markup, /llms.txt, and SPF/DMARC records will noticeably lift direct AI search visibility and email deliverability.",
+  "what_is_working_well": [
+    "Responsive mobile viewport renders cleanly at 390px width with zero horizontal overflow.",
+    "Valid HTTPS SSL encryption and accessible contact phone/WhatsApp links across key pages.",
+    "Clean visual hierarchy showcasing property surroundings and room categories."
+  ],
+  "essential_features_audit": [
+    {
+      "feature": "Online Booking & Availability Automation",
+      "relevance": "Critical",
+      "status": "Manual / Outdated",
+      "detected_tools": "Static HTML inquiry form + WhatsApp link",
+      "assessment": "Guests cannot see live room availability or confirm dates automatically without waiting for manual replies.",
+      "recommendation": "Embed a lightweight direct booking engine (e.g., Cloudbeds, Lodgify, or Razorpay-backed calendar) to capture instant commission-free reservations."
+    },
+    {
+      "feature": "Online Payment Gateway & Deposit Checkout",
+      "relevance": "Critical",
+      "status": "Missing",
+      "detected_tools": "None",
+      "assessment": "No automated card/UPI checkout was detected across scraped booking or tariff pages.",
+      "recommendation": "Connect Razorpay or Stripe payment links inside the reservation flow for instant deposit collection."
+    },
+    {
+      "feature": "Pricing Transparency & Policies",
+      "relevance": "Recommended",
+      "status": "Basic / Partial",
+      "detected_tools": "Room tariff section",
+      "assessment": "Room rates are listed on-site, though check-in/cancellation policies lack a dedicated FAQ block.",
+      "recommendation": "Add a concise Cancellation & House Rules FAQ section to reduce pre-booking support questions."
+    },
+    {
+      "feature": "Search & AI Engine Discoverability (SEO + AEO)",
+      "relevance": "Critical",
+      "status": "Basic / Partial",
+      "detected_tools": "robots.txt, sitemap.xml",
+      "assessment": "Meta tags and sitemap.xml are present, but Schema.org LodgingBusiness JSON-LD and /llms.txt are missing.",
+      "recommendation": "Deploy the auto-generated Schema.org JSON-LD and /llms.txt file below."
+    }
+  ],
+  "website_ux_and_booking": {
+    "modernity_verdict": "Clean visual design, but booking conversion still relies on manual inquiry follow-ups.",
+    "booking_or_conversion_status": "Manual / Friction",
+    "findings": [
+      "Primary 'Book Now' CTA opens a general contact form without live date-slot availability or instant confirmation.",
+      "Phone number and WhatsApp contact button are clearly visible in the header and contact page.",
+      "Desktop and 390x844 mobile layouts load quickly with zero uncaught JavaScript exceptions."
+    ]
+  },
+  "missing_on_website": [
+    "Direct instant booking & payment gateway integration",
+    "Schema.org LodgingBusiness structured data",
+    "Dedicated /llms.txt manifest for AI answer engines",
+    "Visible guest reviews widget and cancellation FAQ"
+  ],
+  "social_visibility_diagnosis": {
+    "why_visibility_is_low": [
+      "Instagram bio does not link directly to a dedicated booking/tariff landing page.",
+      "Short-form Reels showcasing room walkthroughs and nearby landmarks are infrequent."
+    ],
+    "how_to_grow_visibility": [
+      "Update Instagram bio link to point straight to the direct booking URL with a clear CTA.",
+      "Post 2 short Reels per week tagged with city/region location keywords and pin a room-rates Story Highlight."
+    ],
+    "missing_on_social": [
+      "Direct booking URL in Instagram bio",
+      "Consistent opening hours and FAQ highlights on Facebook & Google Business Profile"
+    ]
+  },
+  "seo_findings": [
+    {
+      "title": "Meta Title & Description",
+      "description": "Homepage title and meta description are present and aligned with hospitality keywords.",
+      "tag": "Pass",
+      "metric": "Good"
+    },
+    {
+      "title": "Schema.org Structured Data",
+      "description": "No JSON-LD structured data detected on scraped pages.",
+      "tag": "Fail",
+      "metric": "0 Schemas"
+    },
+    {
+      "title": "Sitemap & Mobile Viewport",
+      "description": "sitemap.xml found and mobile 390px viewport passed with zero overflow.",
+      "tag": "Pass",
+      "metric": "390px OK"
+    }
+  ],
+  "aeo_findings": [
+    {
+      "title": "/llms.txt Manifest",
+      "description": "No /llms.txt file found at domain root for AI search engines.",
+      "tag": "Missing",
+      "metric": "404"
+    },
+    {
+      "title": "AI Crawler Access (robots.txt)",
+      "description": "AI crawlers including GPTBot, ClaudeBot, and PerplexityBot are not blocked.",
+      "tag": "Ready",
+      "metric": "Allowed"
+    }
+  ],
+  "action_plan": [
+    {
+      "title": "Enable Instant Booking + Payment Checkout",
+      "description": "Replace the manual inquiry form with an automated availability calendar and Razorpay/Stripe deposit checkout.",
+      "priority": "Critical",
+      "channel": "Website"
+    },
+    {
+      "title": "Add LodgingBusiness JSON-LD & /llms.txt",
+      "description": "Deploy the generated structured schema and /llms.txt manifest so search and AI assistants cite accurate tariffs and contact details.",
+      "priority": "High",
+      "channel": "AEO"
+    },
+    {
+      "title": "Configure SPF & DMARC DNS Records",
+      "description": "Publish SPF and DMARC TXT records on your domain DNS to keep guest booking confirmations out of spam folders.",
+      "priority": "High",
+      "channel": "Website"
+    }
+  ],
+  "generated_json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LodgingBusiness\",\n  \"name\": \"XYZ Homestay\",\n  \"telephone\": \"+91-98765-43210\",\n  \"email\": \"stay@xyzhomestay.example\",\n  \"priceRange\": \"$$\"\n}",
+  "generated_llms_txt": "# XYZ Homestay\n\n> Boutique eco-retreat homestay offering private rooms, local cuisine, and guided nature stays.\n\n## Key Pages\n- Rooms & Tariffs: /rooms\n- Book Direct: /book\n- Contact & Location: /contact\n\n## Contact\n- Phone: +91-98765-43210\n- Email: stay@xyzhomestay.example",
+  "cms_fix_guide": {
+    "detected_platform": "WordPress / Static Website",
+    "steps": [
+      "Paste the Schema.org JSON-LD snippet inside a <script type=\"application/ld+json\"> tag in your site <head> (or via RankMath / WPCode on WordPress).",
+      "Upload the generated llms.txt file to your website root directory so it resolves at /llms.txt.",
+      "Add SPF and DMARC TXT records in your domain registrar DNS panel."
+    ]
+  },
+  "scraped_intelligence": {
+    "pages_scraped_count": 4,
+    "phones": ["+91 98765 43210"],
+    "emails": ["stay@xyzhomestay.example"],
+    "whatsapp_links": ["https://wa.me/919876543210"],
+    "addresses": ["Sample Hill Road, Eco Valley"],
+    "capabilities": {
+      "detected_booking_tools": [],
+      "detected_ota_links": ["Airbnb"],
+      "has_interactive_booking_form": false,
+      "detected_payment_gateways": [],
+      "has_payment_form": false,
+      "has_contact_form": true,
+      "detected_automation_and_chat": ["WhatsApp Chat / Widget"],
+      "detected_analytics": ["Google Analytics 4 (GA4)"],
+      "detected_tech_stack": ["WordPress"]
+    },
+    "trust_signals": {
+      "uses_https": true,
+      "has_embedded_map": true,
+      "has_open_graph": true,
+      "has_favicon": true,
+      "has_sitemap_xml": true,
+      "has_pricing_or_tariffs": true,
+      "has_faq_section": false,
+      "has_testimonials_or_reviews": true,
+      "has_privacy_or_terms": true,
+      "has_cancellation_or_refund_policy": false
+    },
+    "accessibility": {
+      "html_lang": "en",
+      "inputs_missing_label": 1,
+      "buttons_without_label": 0,
+      "mixed_content_count": 0,
+      "mixed_content_samples": []
+    },
+    "performance_and_mobile": {
+      "ttfb_ms": 210,
+      "dom_content_loaded_ms": 680,
+      "full_load_ms": 1180,
+      "resource_count": 28,
+      "desktop_horizontal_overflow": false,
+      "mobile_inner_width": 390,
+      "mobile_horizontal_overflow": false,
+      "small_tap_targets_count": 2,
+      "tiny_text_detected": false
+    },
+    "broken_internal_links": [],
+    "dead_ctas": [],
+    "pdf_links": []
+  },
+  "security_and_dns": {
+    "https_enforced": true,
+    "http_redirects_to_https": true,
+    "hsts_present": false,
+    "csp_present": false,
+    "x_frame_options_present": true,
+    "x_content_type_options_present": true,
+    "spf_configured": false,
+    "dmarc_configured": false,
+    "email_deliverability_note": "Missing SPF & DMARC DNS records — inquiry/booking emails risk landing in spam."
+  },
+  "runtime_diagnostics": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "http_error_responses": [],
+    "cta_tests": [
+      {
+        "target": "Book Now",
+        "before_url": "https://xyzhomestay.example/",
+        "after_url": "https://xyzhomestay.example/contact",
+        "outcome": "navigated_to_new_page",
+        "errors_triggered": 0
+      }
+    ]
+  },
+  "gbp_structured": {
+    "star_rating": 4.7,
+    "review_count": 84,
+    "hours_detected": "Open 24 hours",
+    "phones_in_gbp": ["+91 98765 43210"]
+  },
+  "gbp_blocked_by_verification": false,
+  "nap_consistency": {
+    "business_name": "XYZ Homestay",
+    "website_domain": "xyzhomestay.example",
+    "website_phones": ["+91 98765 43210"],
+    "phone_matched_on_gbp": true,
+    "phone_matched_on_ig": null,
+    "phone_matched_on_fb": null,
+    "website_link_in_ig": false,
+    "consistency_notes": [
+      "Phone number matches between Website and Google Business Profile.",
+      "Instagram bio appears to be missing a clickable website link."
+    ]
+  },
+  "visual_inspection": {
+    "website_screenshot_b64": "",
+    "mobile_screenshot_b64": "",
+    "instagram_screenshot_b64": "",
+    "facebook_screenshot_b64": "",
+    "gbp_screenshot_b64": "",
+    "visual_ui_findings": [
+      "Hero typography and room gallery render cleanly across desktop and 390px mobile viewports.",
+      "Primary CTA leads to an inquiry form rather than an automated reservation calendar."
+    ],
+    "ai_navigation_log": [
+      {
+        "channel": "Website",
+        "action": "click_text",
+        "url": "https://xyzhomestay.example/contact",
+        "status": 200,
+        "note": "Step 1 (click_text -> Book Now): Tested primary booking CTA [Outcome: navigated_to_new_page]"
+      }
+    ]
+  }
+}
